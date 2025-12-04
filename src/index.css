@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ajustes globales */
+html, body, #root { height: 100%; }
+:root { color-scheme: light; font-family: 'Work Sans','Noto Sans',system-ui,sans-serif; }
